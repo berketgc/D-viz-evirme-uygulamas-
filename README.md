@@ -1,16 +1,21 @@
-# React + Vite
+# Döviz Çevirici
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Bu proje, **React ve Vite** kullanılarak yapılmış basit bir döviz çevirici uygulamasıdır. Kullanıcılar bir para birimini seçip başka bir para birimine dönüştürebilir.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Özellikler
 
-## React Compiler
+- USD, TRY, EUR ve API’de mevcut diğer dövizler arasında dönüşüm
+- API kullanarak güncel döviz kurları
+- Boş inputta işlem yapılmama kontrolü
+- Sonuçlar input alanında gösterilir
+- Arka plan resmi veya gradient ile estetik tasarım
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Kurulum
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Projeyi klonlayın:
+```bash
+git clone https://github.com/kullaniciadi/doviz-cevirici.git
