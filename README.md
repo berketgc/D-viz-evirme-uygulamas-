@@ -1,5 +1,7 @@
 # Döviz Çevirici
 
+LİVE: https://vercel.com/berkes-projects-41d9fa5a/doviz-cevirme-uygulamasi
+
 Bu proje, **React ve Vite** kullanılarak yapılmış basit bir döviz çevirici uygulamasıdır. Kullanıcılar bir para birimini seçip başka bir para birimine dönüştürebilir.
 
 ---
